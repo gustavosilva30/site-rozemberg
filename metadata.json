@@ -1,0 +1,6 @@
+{
+  "name": "Rozemberg Automotivos — Funilaria, Pintura e Peças em Amambai",
+  "description": "Site institucional da Rozemberg Automotivos em Amambai, MS. Funilaria e pintura, martelinho de ouro, estética automotiva, para-brisas, venda e instalação de peças. Atendemos todas as seguradoras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
